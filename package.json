@@ -1,7 +1,7 @@
 {
   "name": "black-meridian-talent",
   "version": "1.0.0",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
@@ -16,6 +16,7 @@
     "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/manrope": "^5.3.0",
     "@playwright/test": "^1.65.1",
+    "gsap": "^3.15.1",
     "pdfjs-dist": "^6.5.438"
   },
   "devDependencies": {

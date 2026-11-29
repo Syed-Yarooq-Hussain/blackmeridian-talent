@@ -1,0 +1,72 @@
+[
+  {
+    "name": "hero-athlete",
+    "file": "/assets/premium/hero-athlete.jpg",
+    "author": "Chris L",
+    "title": "Sprinter in Action on Outdoor Track",
+    "url": "https://www.pexels.com/photo/sprinter-in-action-on-outdoor-track-37927156/",
+    "downloadUrl": "https://images.pexels.com/photos/37927156/pexels-photo-37927156.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-11-28",
+    "subject": "Real full-body athlete sprinting on an outdoor track at a sports meet; landscape, runner centered-right.",
+    "representation": "Illustrative stock photo, not a represented talent or agency client."
+  },
+  {
+    "name": "creator-recording",
+    "file": "/assets/premium/creator-recording.jpg",
+    "author": "cottonbro studio",
+    "title": "A Woman in Brown Tank Top Taking a Video",
+    "url": "https://www.pexels.com/photo/a-woman-in-brown-tank-top-taking-a-video-6964860/",
+    "downloadUrl": "https://images.pexels.com/photos/6964860/pexels-photo-6964860.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-11-28",
+    "subject": "Woman setting up a smartphone on a tripod to record herself; face on right, equipment on left; landscape.",
+    "representation": "Illustrative stock photo, not a represented talent or agency client."
+  },
+  {
+    "name": "creator-product",
+    "file": "/assets/premium/creator-product.jpg",
+    "author": "Ron Lach",
+    "title": "A Tattooed Woman Vlogging on Her Phone while Putting a Clip on Her Hair",
+    "url": "https://www.pexels.com/photo/a-tattooed-woman-vlogging-on-her-phone-while-putting-a-clip-on-her-hair-8371120/",
+    "downloadUrl": "https://images.pexels.com/photos/8371120/pexels-photo-8371120.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-11-28",
+    "subject": "Woman demonstrating a hair clip to smartphone on tripod, with makeup nearby; portrait. Demonstration scene, not evidence of a paid collaboration.",
+    "representation": "Illustrative stock photo, not a represented talent, client, or actual commissioned campaign."
+  },
+  {
+    "name": "creator-podcast",
+    "file": "/assets/premium/creator-podcast.jpg",
+    "author": "Alan Quirván",
+    "title": "Woman during Recording",
+    "url": "https://www.pexels.com/photo/woman-during-recording-14540964/",
+    "downloadUrl": "https://images.pexels.com/photos/14540964/pexels-photo-14540964.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-11-28",
+    "subject": "Woman with headphones and microphone recording a video podcast; phone and computer visible; portrait.",
+    "representation": "Illustrative stock photo, not a represented talent or agency client."
+  },
+  {
+    "name": "boxing",
+    "author": "Diego Corona",
+    "url": "https://unsplash.com/photos/0jCAWsE_qfA",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "name": "football",
+    "author": "Manuel Navarro",
+    "url": "https://unsplash.com/photos/V4G9k-ev8q0",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "name": "athletics",
+    "author": "Jorge Alberto Vega Barrera",
+    "url": "https://unsplash.com/photos/1-nuy7fD3fw",
+    "license": "https://unsplash.com/license"
+  }
+]
