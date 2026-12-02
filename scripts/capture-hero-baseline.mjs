@@ -1,0 +1,3 @@
+﻿import {chromium} from '@playwright/test';
+import fs from 'node:fs/promises';
+const b=await chromium.launch({channel:'chrome',headless:true});await fs.mkdir('artifacts/reference-redesign',{recursive:true});try{for(const width of [390,768,1440]){const p=await b.newPage({viewport:{width,height:1000},reducedMotion:'reduce'});await p.goto('http://127.0.0.1:5173/?lang=de');await p.locator('.hero').waitFor();await p.evaluate(()=>document.fonts.ready);await p.locator('.hero img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));await p.locator('.hero').screenshot({path:`artifacts/reference-redesign/hero-before-${width}.png`});await p.close();}}finally{await b.close()}

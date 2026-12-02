@@ -1,0 +1,92 @@
+﻿import fs from 'node:fs/promises';
+import {premiumCopy} from '../ui/copy.js';
+import {referenceCopy} from '../ui/reference-copy.js';
+const revisions={
+ de:{
+  aboutHeading:'Profil. Partner.',aboutEmphasis:'Klare Verträge.',
+  aboutIntro:'Black Meridian Talent übernimmt die kommerzielle Positionierung von Sportlern und Creatorn. Wir sprechen passende Marken an, verhandeln Leistungen, Honorare und Nutzungsrechte und koordinieren anschließend Briefings, Termine und Freigaben.',
+  responsibility1:'Profil & Positionierung',responsibility1Text:'Sportliche Ziele, Themen und Zielgruppen als Grundlage für die Vermarktung festlegen.',
+  responsibility2:'Honorare & Rechte',responsibility2Text:'Leistungsumfang, Vergütung, Laufzeit, Exklusivität und Nutzungsrechte verhandeln.',
+  responsibility3:'Briefing & Umsetzung',responsibility3Text:'Partnerkommunikation, Freigaben und Termine bis zur Veröffentlichung koordinieren.',
+  sportHeading:'Karriere planen.',sportEmphasis:'Interessen vertreten.',
+  sportLead:'Training und Wettkampf setzen den Takt. Wir organisieren die kommerzielle Seite deiner Karriere.',
+  sportBody:'Wir entwickeln deine Positionierung, sprechen Sponsoren an und verhandeln Leistungen und Konditionen. Medienanfragen und Auftritte stimmen wir mit deinem Trainings- und Wettkampfkalender ab.',
+  sportCTA:'Sportmanagement anfragen',sportPill1:'Positionierung & Karriereplanung',sportPill2:'Sponsoren & Konditionen',sportPill3:'Medien & Terminplanung',
+  creatorHeading:'Dein Profil.',creatorEmphasis:'Deine Konditionen.',
+  creatorLead:'Deine Themen und deine Community bestimmen, welche Marken zu dir passen.',
+  creatorBody:'Wir schärfen deine Positionierung und prüfen Kooperationen auf Themen, Zielgruppe und Format. Wir verhandeln Honorare, Exklusivität und Nutzungsrechte und koordinieren Briefings, Freigaben und Veröffentlichung. Du gestaltest die Inhalte; wir übernehmen die kommerzielle Abstimmung.',
+  creatorCTA:'Creator-Management anfragen',creatorCaption1:'Creator beim Einrichten einer Smartphone-Aufnahme',creatorCaption2:'Produktvorführung vor einer Smartphone-Kamera',creatorCaption3:'Aufnahme eines Video-Podcasts',
+  serviceEyebrow:'Positionierung, Verhandlung, Umsetzung',
+  serviceIntro:'Sponsoring muss zum Saisonplan passen. Creator-Kooperationen müssen zu Themen und Community passen. Wir klären Partnerwahl, Leistungen und Rechte und koordinieren die Umsetzung für Talente und Unternehmen.',
+  serviceHint:'Entdecke Leistungen, Zuständigkeiten und den passenden Anfrageweg.',
+  s1:'Sportmanagement',s2:'Influencer-Management',s3:'Sponsoring und Markenpartnerschaften',s4:'Werbekampagnen',
+  serviceSummary1:'Positionierung, Sponsorenansprache und Vertragskonditionen – abgestimmt auf Training und Wettkampf.',
+  serviceSummary2:'Markenauswahl, Honorare und Nutzungsrechte für Content, der zu deinem Profil passt.',
+  serviceSummary3:'Partner auswählen, Leistungen vereinbaren und Laufzeit, Exklusivität sowie Rechte verhandeln.',
+  serviceSummary4:'Talent-Auswahl, Briefing und Veröffentlichung – aus einem koordinierten Kampagnenplan.',
+  s1Text:'Wir legen mit dir fest, wie du dich kommerziell positionierst und welche Partnerschaften zu deinen sportlichen Zielen passen. Wir übernehmen die Sponsorenansprache, verhandeln Leistungen und Konditionen und koordinieren Medienanfragen und Auftritte. Dein Trainings- und Wettkampfkalender gibt den zeitlichen Rahmen vor.',
+  s2Text:'Wir entwickeln deine kommerzielle Positionierung anhand deiner Themen, Formate und Zielgruppe. Markenanfragen prüfen wir auf inhaltliche Passung und Leistungsumfang. Wir verhandeln Honorare, Exklusivität und Nutzungsrechte und begleiten Kooperationen vom Briefing über die Freigabe bis zur Veröffentlichung.',
+  s3Text:'Wir klären, wen eine Marke erreichen möchte und welche Leistungen ein Talent dafür einbringen kann. Daraus entwickeln wir den Rahmen für eine Partnerschaft: Inhalte, Auftritte, Laufzeit, Exklusivität und Nutzungsrechte. Wir sprechen potenzielle Partner an, verhandeln Konditionen und koordinieren die vereinbarten Leistungen.',
+  s4Text:'Wir übersetzen das Kampagnenziel in ein Briefing, wählen passende Sportler oder Creator aus und planen Inhalte, Termine und Nutzungsumfang. Anschließend koordinieren wir die Abstimmung zwischen Unternehmen und Talenten, die Freigaben und die Veröffentlichung. Zuständigkeiten und vereinbarte Leistungen bleiben dabei Teil desselben Ablaufs.',
+  serviceList1:['Kommerzielle Positionierung & Karriereplanung','Sponsorenansprache & Konditionen','Medienanfragen & Abstimmung mit dem Wettkampfkalender'],
+  serviceList2:['Profilentwicklung & Prüfung von Markenanfragen','Honorare, Exklusivität & Nutzungsrechte','Briefings, Freigaben & Veröffentlichung'],
+  serviceList3:['Partnerauswahl & vereinbarte Leistungen','Laufzeit, Exklusivität & Rechte','Verhandlung & laufende Partnerkommunikation'],
+  serviceList4:['Kampagnenbriefing & Talent-Auswahl','Content-Plan, Termine & Nutzungsumfang','Abstimmung, Freigaben & Veröffentlichung'],
+  serviceCTA1:'Sportmanagement anfragen',serviceCTA2:'Influencer-Management anfragen',serviceCTA3:'Sponsoring anfragen',serviceCTA4:'Werbekampagne anfragen',
+  brandHeading:'Talente auswählen.',brandEmphasis:'Kampagnen steuern.',
+  brandIntro:'Wir wählen Sportler und Creator nach Zielgruppe, Themen und Kampagnenziel aus. Mit dir stimmen wir Leistungen, Budgetrahmen und Nutzungsrechte ab. Von der ersten Anfrage bis zur Veröffentlichung koordinieren wir die Zusammenarbeit zwischen deiner Marke und den Talenten.',
+  formatsLabel:'Sponsoring- und Kampagnenformate',formatsNote:'Mögliche Leistungen – keine Darstellung bereits umgesetzter Kundenprojekte.',
+  format1:'Saison-Sponsoring',format1Text:'Inhalte und Auftritte entlang des Saisonplans vereinbaren. Leistungen, Termine, Laufzeit und Partnerrechte werden vor Beginn abgestimmt.',
+  format2:'Produktlaunch',format2Text:'Sportler oder Creator für einen Produktstart auswählen. Briefing, Inhalte, Veröffentlichungstermine und Nutzungsrechte werden gemeinsam festgelegt.',
+  format3:'Event-Aktivierung',format3Text:'Talent-Auftritte und begleitenden Content für ein Event koordinieren: von Verfügbarkeit und Briefing bis zu Ablauf, Freigaben und Veröffentlichung.',
+  format4:'Langfristige Partnerschaft',format4Text:'Wiederkehrende Inhalte und Auftritte planen. Laufzeit, Exklusivität, Nutzungsrechte und Abstimmungswege bilden den vereinbarten Rahmen.',
+  contactIntro:'Als Talent: Nenne uns deine Disziplin oder Kanäle und dein nächstes kommerzielles Ziel. Als Unternehmen: Beschreibe Zielgruppe, gewünschte Leistungen, Zeitraum und Budgetrahmen.'
+ },
+ en:{
+  aboutHeading:'Profile. Partners.',aboutEmphasis:'Clear agreements.',
+  aboutIntro:'Black Meridian Talent manages commercial positioning for athletes and creators. We approach relevant brands, negotiate deliverables, fees and usage rights, then coordinate briefs, schedules and approvals.',
+  responsibility1:'Profile & positioning',responsibility1Text:'Define sporting goals, topics and audiences as the basis for commercial positioning.',
+  responsibility2:'Fees & rights',responsibility2Text:'Negotiate deliverables, compensation, duration, exclusivity and usage rights.',
+  responsibility3:'Briefing & delivery',responsibility3Text:'Coordinate partner communication, approvals and schedules through to publication.',
+  sportHeading:'Plan your career.',sportEmphasis:'Represent your interests.',
+  sportLead:'Training and competition set the pace. We organise the commercial side of your career.',
+  sportBody:'We develop your positioning, approach sponsors and negotiate deliverables and terms. Media enquiries and appearances are planned around your training and competition calendar.',
+  sportCTA:'Enquire about sports management',sportPill1:'Positioning & career planning',sportPill2:'Sponsors & commercial terms',sportPill3:'Media & scheduling',
+  creatorHeading:'Your profile.',creatorEmphasis:'Your terms.',
+  creatorLead:'Your topics and your community determine which brands fit your work.',
+  creatorBody:'We develop your positioning and assess collaborations against your topics, audience and formats. We negotiate fees, exclusivity and usage rights, and coordinate briefs, approvals and publication. You shape the content; we manage the commercial arrangements.',
+  creatorCTA:'Enquire about creator management',creatorCaption1:'Creator setting up a smartphone recording',creatorCaption2:'Product demonstration for a smartphone camera',creatorCaption3:'Recording a video podcast',
+  serviceEyebrow:'Positioning, negotiation, delivery',
+  serviceIntro:'Sponsorship needs to fit the season. Creator collaborations need to fit the content and community. We manage partner selection, deliverables and rights, and coordinate the work for talent and companies.',
+  serviceHint:'Explore the responsibilities, deliverables and enquiry route for each service.',
+  s1:'Sports management',s2:'Influencer management',s3:'Sponsorship & brand partnerships',s4:'Advertising campaigns',
+  serviceSummary1:'Positioning, sponsor outreach and commercial terms, planned around training and competition.',
+  serviceSummary2:'Brand selection, fees and usage rights for content that fits your profile.',
+  serviceSummary3:'Select partners, agree deliverables and negotiate duration, exclusivity and rights.',
+  serviceSummary4:'Talent selection, briefing and publication within one coordinated campaign plan.',
+  s1Text:'We work with you to define your commercial positioning and the partnerships that fit your sporting goals. We approach sponsors, negotiate deliverables and terms, and coordinate media enquiries and appearances. Your training and competition calendar determines the schedule.',
+  s2Text:'We develop your commercial positioning around your topics, formats and audience. We assess brand enquiries for relevance and scope, negotiate fees, exclusivity and usage rights, and manage collaborations from the brief through approvals to publication.',
+  s3Text:'We establish who a brand wants to reach and what a talent can contribute. That defines the partnership: content, appearances, duration, exclusivity and usage rights. We approach potential partners, negotiate terms and coordinate the agreed deliverables.',
+  s4Text:'We translate the campaign objective into a brief, select relevant athletes or creators and plan content, schedules and usage rights. We then coordinate communication between the company and talent, approvals and publication. Responsibilities and agreed deliverables remain part of the same process.',
+  serviceList1:['Commercial positioning & career planning','Sponsor outreach & commercial terms','Media enquiries & competition-aware scheduling'],
+  serviceList2:['Profile development & brand enquiry assessment','Fees, exclusivity & usage rights','Briefs, approvals & publication'],
+  serviceList3:['Partner selection & agreed deliverables','Duration, exclusivity & rights','Negotiation & ongoing partner communication'],
+  serviceList4:['Campaign briefing & talent selection','Content planning, schedules & usage scope','Coordination, approvals & publication'],
+  serviceCTA1:'Enquire about sports management',serviceCTA2:'Enquire about influencer management',serviceCTA3:'Enquire about sponsorship',serviceCTA4:'Enquire about an advertising campaign',
+  brandHeading:'Select talent.',brandEmphasis:'Manage campaigns.',
+  brandIntro:'We select athletes and creators based on audience, topics and campaign objectives. We agree deliverables, the budget framework and usage rights with you. From the first enquiry to publication, we coordinate the collaboration between your brand and the talent.',
+  formatsLabel:'Sponsorship and campaign formats',formatsNote:'Illustrative service formats, not previously delivered client projects.',
+  format1:'Season sponsorship',format1Text:'Agree content and appearances around the season. Deliverables, dates, duration and partner rights are established before work begins.',
+  format2:'Product launch',format2Text:'Select athletes or creators for a product launch. Establish the brief, content, publication dates and usage rights together.',
+  format3:'Event activation',format3Text:'Coordinate talent appearances and supporting content for an event, from availability and briefing through the running order, approvals and publication.',
+  format4:'Long-term partnership',format4Text:'Plan recurring content and appearances. Duration, exclusivity, usage rights and communication processes form the agreed framework.',
+  contactIntro:'For talent: tell us your discipline or channels and your next commercial goal. For companies: outline the audience, required deliverables, timeframe and budget range.'
+ }
+};
+await fs.mkdir('artifacts/editorial-audit',{recursive:true});
+const log={};
+for(const lang of ['de','en']){log[lang]=Object.fromEntries(Object.entries(revisions[lang]).map(([k,v])=>[k,{before:referenceCopy[lang][k]??premiumCopy[lang][k],after:v}]));Object.assign(premiumCopy[lang],revisions[lang]);for(const k of Object.keys(revisions[lang]))delete referenceCopy[lang][k];const file=`public/locales/${lang}.json`;const locale=JSON.parse(await fs.readFile(file,'utf8'));Object.assign(locale,revisions[lang]);await fs.writeFile(file,JSON.stringify(locale,null,2)+'\n');}
+await fs.writeFile('ui/copy.js','// German and English editorial source. Other locale files retain their translations.\nexport const premiumCopy = '+JSON.stringify(premiumCopy,null,2)+';\n');
+await fs.writeFile('ui/reference-copy.js','// Reference layout labels; marketing copy lives in copy.js.\nexport const referenceCopy = '+JSON.stringify(referenceCopy,null,2)+';\n');
+await fs.writeFile('artifacts/editorial-audit/copy-changes.json',JSON.stringify(log,null,2));
+console.log('Revised DE/EN copy; hero, tagline, ten other translations and client-supplied team copy preserved.');

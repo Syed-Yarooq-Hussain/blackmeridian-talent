@@ -68,5 +68,41 @@
     "author": "Jorge Alberto Vega Barrera",
     "url": "https://unsplash.com/photos/1-nuy7fD3fw",
     "license": "https://unsplash.com/license"
+  },
+  {
+    "name": "architecture",
+    "file": "/assets/premium/architecture.jpg",
+    "author": "Juan Pablo Daniel",
+    "title": "Modern Geometric Black and White Building Facade",
+    "url": "https://www.pexels.com/photo/modern-geometric-black-and-white-building-facade-36197789/",
+    "downloadUrl": "https://images.pexels.com/photos/36197789/pexels-photo-36197789.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-12-03",
+    "subject": "Monochrome geometric architectural facade, editorial illustration; not the agency offices.",
+    "representation": "Illustrative stock photo; no ownership or affiliation implied."
+  },
+  {
+    "name": "campaign-studio",
+    "file": "/assets/premium/campaign-studio.jpg",
+    "author": "Cemrecan Yurtman",
+    "title": "Professional Film Crew Behind the Scenes in Studio",
+    "url": "https://www.pexels.com/photo/professional-film-crew-behind-the-scenes-in-studio-38058993/",
+    "downloadUrl": "https://images.pexels.com/photos/38058993/pexels-photo-38058993.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-12-03",
+    "subject": "Camera operator working with professional cinema camera in a studio, warm natural side lighting.",
+    "representation": "Illustrative stock photo, not an agency campaign or endorsement by a person or equipment brand."
+  },
+  {
+    "name": "sponsorship",
+    "file": "/assets/premium/sponsorship.jpg",
+    "author": "Manuel Navarro",
+    "title": "Football team — sponsorship illustration",
+    "url": "https://unsplash.com/photos/V4G9k-ev8q0",
+    "license": "https://unsplash.com/license",
+    "subject": "Existing licensed football-team photograph reused as the sponsorship illustration.",
+    "representation": "Illustrative stock photo, not represented talents or a confirmed sponsorship."
   }
 ]

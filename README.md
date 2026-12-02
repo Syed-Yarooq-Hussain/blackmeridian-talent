@@ -23,3 +23,9 @@ Read [REDESIGN.md](REDESIGN.md) for direction, client-feedback checklist, valida
 `public/admin/config.yml` retains a placeholder GitHub repository. Supply the real repository and Decap OAuth configuration before authenticated editorial publishing. The roster is empty; no fake talent profiles are persisted.
 
 Confirm legal company details and review additional-language editorial copy before launch. German and English copy are authored in `ui/copy.js`; ten other languages retain adapted existing translations.
+
+## Current reference implementation
+
+The latest homepage follows the supplied full-page mockup below the approved hero. See [REFERENCE-IMPLEMENTATION.md](REFERENCE-IMPLEMENTATION.md) and [the visual review](artifacts/reference-redesign/review.html). `homepage.css` and `ui/reference-home.js` own the new section compositions; `ui/services.js` supplies four service covers and the existing details are available in accessible dialogs.
+
+Run `node scripts/check-reference-home.mjs` for hero pixel preservation and responsive screenshots, in addition to `npm test` and `node scripts/studio-qa.mjs`. No deployment is included.
