@@ -1,6 +1,11 @@
-﻿// Editorial copy: DE and EN are authored; existing locales remain the source for shared fields.
+// Editorial copy: DE and EN are authored; existing locales remain the source for shared fields.
 export const premiumCopy = {
  de: {
+  serviceIntro:'Von der ersten Positionierung bis zur langfristigen Partnerschaft. Vier Disziplinen, die dein Talent und deine Marke gezielt weiterbringen.',
+  serviceSummary1:'Karriereplanung, professionelle Vertretung und eine Positionierung, die dein Talent weiterentwickelt.',
+  serviceSummary2:'Eine klare Positionierung, passende Marken und Raum für Content mit eigener Handschrift.',
+  serviceSummary3:'Relevante Partner. Klare Konditionen. Zusammenarbeit mit langfristiger Perspektive.',
+  serviceSummary4:'Von der Idee bis zur Veröffentlichung: Talente, Inhalte und Umsetzung aus einem abgestimmten Plan.',
   heroIntro:'Management für Sportler und Creator. Wir entwickeln Positionierung, verhandeln Partnerschaften und steuern die Zusammenarbeit.',
   heroSport:'Leistung auf dem Platz. Perspektive darüber hinaus.',heroCreator:'Eine eigene Stimme. Eine klare kommerzielle Richtung.',
   sportNav:'Sport',creatorNav:'Creators',heroExplore:'Unsere Arbeit entdecken',heroScene:'Bildwelt auswählen',
@@ -13,7 +18,7 @@ export const premiumCopy = {
   creatorCTA:'Über dein Creator-Profil sprechen',creatorCaption1:'Content mit eigener Perspektive.',creatorCaption2:'Produkte im richtigen Kontext.',creatorCaption3:'Persönlichkeit vor der Kamera.',
   serviceEyebrow:'Was wir für dich übernehmen',serviceHeading:'Vier Disziplinen.',serviceEmphasis:'Eine klare Linie.',serviceHint:'Wähle eine Leistung, um Details zu entdecken.',
   s1:'Sportmanagement',s1Text:'Karriereziele und Wettkampfkalender bilden die Grundlage. Wir strukturieren die Vermarktung, sprechen Sponsoren an und koordinieren Medienanfragen und Auftritte.',
-  s2:'Creator Management',s2Text:'Wir prüfen Markenfit und Briefings, verhandeln Honorare und Nutzungsrechte und koordinieren Freigaben. Kooperationen werden so geplant, dass sie zu deinem Profil und deinem Content passen.',
+  s2:'Influencer-Management',s2Text:'Wir prüfen Markenfit und Briefings, verhandeln Honorare und Nutzungsrechte und koordinieren Freigaben. Kooperationen werden so geplant, dass sie zu deinem Profil und deinem Content passen.',
   s3:'Sponsoring & Partnerschaften',s3Text:'Wir bringen Leistungsumfang, Laufzeit und Exklusivität auf einen gemeinsamen Nenner. Von einer Saisonpartnerschaft bis zur längerfristigen Markenbindung — mit klaren Vereinbarungen für beide Seiten.',
   s4:'Kampagnen & Aktivierungen',s4Text:'Wir verbinden Kampagnenziel, passende Talente und ein konkretes Umsetzungskonzept. Briefing, Inhalte, Nutzungsumfang und Veröffentlichung laufen in einem abgestimmten Prozess zusammen.',
   serviceList1:['Positionierung & Karriereplanung','Sponsorenansprache & Konditionen','Medienanfragen & Terminabstimmung'],
@@ -38,6 +43,11 @@ export const premiumCopy = {
   name:'Name',serviceContext:'Leistung',privacy:'Datenschutz'
  },
  en: {
+  serviceIntro:'From defining your position to building lasting partnerships. Four disciplines that move your talent and your brand forward.',
+  serviceSummary1:'Career planning, professional representation and positioning that develops your talent.',
+  serviceSummary2:'Clear positioning, relevant brands and room for content with your own signature.',
+  serviceSummary3:'Relevant partners. Clear terms. Collaborations built for the long term.',
+  serviceSummary4:'From concept to publication: talent, content and delivery coordinated around one plan.',
   heroIntro:'Management for athletes and creators. We develop positioning, negotiate partnerships and coordinate the work behind them.',
   heroSport:'Performance on the field. A perspective beyond it.',heroCreator:'An individual voice. A clear commercial direction.',
   sportNav:'Sport',creatorNav:'Creators',heroExplore:'Explore our approach',heroScene:'Choose image story',
