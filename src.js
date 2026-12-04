@@ -5,6 +5,7 @@ import '@fontsource/cormorant-garamond/400.css';
 import '@fontsource/cormorant-garamond/400-italic.css';
 import './premium.css';
 import './homepage.css';
+import './ui/team-editorial.css';
 import {pageComponents} from './ui/components.js';
 import {teamSection} from './ui/team.js';
 import {premiumCopy} from './ui/copy.js';

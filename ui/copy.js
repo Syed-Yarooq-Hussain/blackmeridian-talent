@@ -1,4 +1,3 @@
-// German and English editorial source. Other locale files retain their translations.
 export const premiumCopy = {
   "de": {
     "serviceIntro": "Sponsoring muss zum Saisonplan passen. Creator-Kooperationen müssen zu Themen und Community passen. Wir klären Partnerwahl, Leistungen und Rechte und koordinieren die Umsetzung für Talente und Unternehmen.",
@@ -15,7 +14,7 @@ export const premiumCopy = {
     "heroScene": "Bildwelt auswählen",
     "sportHeading": "Karriere planen.",
     "sportEmphasis": "Interessen vertreten.",
-    "sportLead": "Training und Wettkampf setzen den Takt. Wir organisieren die kommerzielle Seite deiner Karriere.",
+    "sportLead": "Sportmanagement für alle Sportarten. Wir organisieren die kommerzielle Seite deiner Karriere – abgestimmt auf deine Disziplin, deine Ziele und deinen Wettkampfkalender.",
     "sportBody": "Wir entwickeln deine Positionierung, sprechen Sponsoren an und verhandeln Leistungen und Konditionen. Medienanfragen und Auftritte stimmen wir mit deinem Trainings- und Wettkampfkalender ab.",
     "sportCTA": "Sportmanagement anfragen",
     "sportPill1": "Positionierung & Karriereplanung",
@@ -120,7 +119,7 @@ export const premiumCopy = {
     "heroScene": "Choose image story",
     "sportHeading": "Plan your career.",
     "sportEmphasis": "Represent your interests.",
-    "sportLead": "Training and competition set the pace. We organise the commercial side of your career.",
+    "sportLead": "Management across all sports. We organise the commercial side of your career around your discipline, goals and competition calendar.",
     "sportBody": "We develop your positioning, approach sponsors and negotiate deliverables and terms. Media enquiries and appearances are planned around your training and competition calendar.",
     "sportCTA": "Enquire about sports management",
     "sportPill1": "Positioning & career planning",

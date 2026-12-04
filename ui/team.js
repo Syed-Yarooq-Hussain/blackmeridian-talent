@@ -9,12 +9,12 @@ const members = [
 export function teamSection() {
   return `<section id="team" class="team-section section" lang="de" aria-labelledby="team-heading">
     <div class="team-intro" data-reveal><span class="eyebrow">Das Team</span>
-      <h2 id="team-heading">Das Team hinter <em>Black Meridian Consulting Sales</em></h2>
+      <h2 id="team-heading">Die Menschen <em>dahinter.</em></h2><p class="team-company">Black Meridian Consulting Sales</p>
       <p class="team-draft-note">Die Namen sind Beispiele für den Entwurf.</p>
     </div>
     <div class="team-list">${members.map(([name, role, description], i) => `<article class="team-member" data-reveal>
       <span class="team-number" aria-hidden="true">0${i + 1}</span>
-      <div><h3>${name}</h3><p class="team-role">${role}</p></div>
+      <div class="team-identity"><h3>${name}</h3><p class="team-role">${role}</p></div>
       <p class="team-description">${description}</p>
     </article>`).join('')}</div>
   </section>`;

@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+import {loadImage,createCanvas} from '@napi-rs/canvas';
+const image=await loadImage('public/assets/premium/sports-montage.png');
+for(const w of [640,1280,1920]){const c=createCanvas(w,Math.round(w*image.height/image.width));c.getContext('2d').drawImage(image,0,0,c.width,c.height);await fs.writeFile(`public/assets/premium/sports-montage-${w}.webp`,c.toBuffer('image/webp'));}
+const path='ui/reference-home.js';let s=await fs.readFile(path,'utf8');s=s.replace("picture('hero-athlete',{alt:t.heroAthleteAlt", "picture('sports-montage',{alt:t.sportsMontageAlt");await fs.writeFile(path,s);
+const copyPath='ui/reference-copy.js';const {referenceCopy}=await import('../ui/reference-copy.js');referenceCopy.de.sportsMontageAlt='Illustrative Sportmontage: Tennis, Fußball, Leichtathletik, Basketball und Schwimmen.';referenceCopy.en.sportsMontageAlt='Illustrative sports montage: tennis, football, athletics, basketball and swimming.';await fs.writeFile(copyPath,'export const referenceCopy = '+JSON.stringify(referenceCopy,null,2)+';\n');
+await fs.appendFile('homepage.css','\n/* Show every discipline in the montage, including narrow screens. */\n.sport-wide-image{align-self:center;aspect-ratio:3/2;height:auto;min-height:0}\n.sport-wide-image img{object-fit:contain;object-position:center}\n@media(max-width:700px){.sport-wide-image figcaption{position:relative;inset:auto;padding:14px 0;margin-top:66.6667%;background:var(--ink)}.sport-wide-image picture{height:auto;bottom:auto;aspect-ratio:3/2}.sport-wide-image:after{display:none}}\n');
+// Keep the full multi-sport composition visible instead of zooming its edges.
+const motion='ui/motion.js';let m=await fs.readFile(motion,'utf8');m=m.replace("yPercent:-3,scale:1.08","yPercent:0,scale:1").replace("{yPercent:3,ease:'none'","{yPercent:0,ease:'none'");await fs.writeFile(motion,m);
+await fs.writeFile('public/assets/premium/sports-montage-provenance.json',JSON.stringify({file:'sports-montage.png',origin:'AI-generated editorial illustration, created for this website',representation:'Illustrative athletes, not represented talent or evidence of agency partnerships.'},null,2));
