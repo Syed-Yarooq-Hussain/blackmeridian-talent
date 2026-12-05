@@ -1,7 +1,8 @@
+import {heroSlider} from './hero-slider.js';
 import {editorialServices} from './services.js';
 import {referenceSections} from './reference-home.js';
 export const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const MEDIA={athlete:'hero-athlete',creator:'creator-recording',product:'creator-editorial',podcast:'campaign-studio',running:'athletics',football:'football',boxing:'boxing'};
+export const MEDIA={creator:'creator-recording'};
 export function picture(name,{alt='',className='',eager=false,sizes='(max-width: 800px) 100vw, 50vw'}={}){
  return `<picture class="${className}"><source type="image/webp" srcset="/assets/premium/${name}-640.webp 640w, /assets/premium/${name}-1280.webp 1280w, /assets/premium/${name}-1920.webp 1920w" sizes="${sizes}"><img src="/assets/premium/${name}-1280.webp" width="1280" height="853" alt="${escapeHTML(alt)}" loading="${eager?'eager':'lazy'}" ${eager?'fetchpriority="high"':''} decoding="async"></picture>`;
 }
@@ -13,7 +14,7 @@ export function pageComponents(t,langs,lang){
  const editorial=referenceSections(t,text,picture,cta);
  return {
  header:()=>`<a class="skip" href="#main">${text('skip')}</a><header class="site-header"><a class="logo" href="#main" aria-label="Black Meridian">${logo()}</a><nav id="nav" aria-label="${text('menu')}">${[['sport','sportNav'],['creators','creatorNav'],['services','services'],['about','about']].map(([id,key])=>`<a href="#${id}"><span>${text(key)}</span></a>`).join('')}</nav><div class="header-tools"><label class="language-control"><span class="sr-only">${text('language')}</span><select id="language">${Object.entries(langs).map(([key,value])=>`<option value="${key}" ${lang===key?'selected':''}>${value}</option>`).join('')}</select></label><a class="header-contact" href="#contact">${text('contact')}</a><button class="menu" aria-expanded="false" aria-controls="nav"><span>${text('menu')}</span><i aria-hidden="true"></i></button></div></header>`,
- hero:()=>`<section class="hero hero-collage" aria-label="Black Meridian Talent Management"><div class="hero-visual"><div class="hero-scene is-active" data-scene="sport">${picture('hero-collage',{alt:'Black Meridian: Sport, Creator, Content-Produktion und Markenpartnerschaften',eager:true,sizes:'(max-width: 800px) 1800px, 100vw'})}</div><div class="hero-scene" data-scene="creators" aria-hidden="true">${picture(MEDIA.creator,{alt:t.heroCreatorAlt,sizes:'(max-width: 800px) 1800px, 100vw'})}</div><div class="hero-scrim"></div></div><div class="hero-topline"><span>BLACK MERIDIAN TALENT MANAGEMENT</span><span>SPORT & CULTURE</span></div><div class="hero-content"><h1 aria-label="Where Talent Meets Direction"><span class="type-mask"><span>Where Talent</span></span><span class="type-mask"><span>Meets <em>Direction</em></span></span></h1><div class="hero-bottom"><p>${text('heroIntro')}</p><div class="actions">${cta('apply')}${cta('campaign','business','outline')}</div></div></div><div class="hero-controls"><div class="scene-select" role="group" aria-label="${text('heroScene')}"><button data-scene-select="sport" aria-pressed="true">${text('sportNav')}<span aria-hidden="true"></span></button><button data-scene-select="creators" aria-pressed="false">${text('creatorNav')}<span aria-hidden="true"></span></button></div><p id="scene-caption">${text('heroSport')}</p><a href="#sport" class="discover">${text('heroExplore')}<span aria-hidden="true">↓</span></a></div></section>`,
+ hero:()=>heroSlider(picture,cta,text,lang),
  sport:editorial.sport,
  creators:editorial.creators,
  services:()=>editorialServices(t,text,picture),

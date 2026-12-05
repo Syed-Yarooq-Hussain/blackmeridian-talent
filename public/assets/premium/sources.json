@@ -1,20 +1,6 @@
 [
   {
-    "name": "hero-athlete",
-    "file": "/assets/premium/hero-athlete.jpg",
-    "author": "Chris L",
-    "title": "Sprinter in Action on Outdoor Track",
-    "url": "https://www.pexels.com/photo/sprinter-in-action-on-outdoor-track-37927156/",
-    "downloadUrl": "https://images.pexels.com/photos/37927156/pexels-photo-37927156.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85",
-    "license": "https://www.pexels.com/license/",
-    "licenseName": "Pexels License",
-    "checked": "2026-11-28",
-    "subject": "Real full-body athlete sprinting on an outdoor track at a sports meet; landscape, runner centered-right.",
-    "representation": "Illustrative stock photo, not a represented talent or agency client."
-  },
-  {
     "name": "creator-recording",
-    "file": "/assets/premium/creator-recording.jpg",
     "author": "cottonbro studio",
     "title": "A Woman in Brown Tank Top Taking a Video",
     "url": "https://www.pexels.com/photo/a-woman-in-brown-tank-top-taking-a-video-6964860/",
@@ -23,55 +9,18 @@
     "licenseName": "Pexels License",
     "checked": "2026-11-28",
     "subject": "Woman setting up a smartphone on a tripod to record herself; face on right, equipment on left; landscape.",
-    "representation": "Illustrative stock photo, not a represented talent or agency client."
-  },
-  {
-    "name": "creator-product",
-    "file": "/assets/premium/creator-product.jpg",
-    "author": "Ron Lach",
-    "title": "A Tattooed Woman Vlogging on Her Phone while Putting a Clip on Her Hair",
-    "url": "https://www.pexels.com/photo/a-tattooed-woman-vlogging-on-her-phone-while-putting-a-clip-on-her-hair-8371120/",
-    "downloadUrl": "https://images.pexels.com/photos/8371120/pexels-photo-8371120.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85",
-    "license": "https://www.pexels.com/license/",
-    "licenseName": "Pexels License",
-    "checked": "2026-11-28",
-    "subject": "Woman demonstrating a hair clip to smartphone on tripod, with makeup nearby; portrait. Demonstration scene, not evidence of a paid collaboration.",
-    "representation": "Illustrative stock photo, not a represented talent, client, or actual commissioned campaign."
-  },
-  {
-    "name": "creator-podcast",
-    "file": "/assets/premium/creator-podcast.jpg",
-    "author": "Alan Quirván",
-    "title": "Woman during Recording",
-    "url": "https://www.pexels.com/photo/woman-during-recording-14540964/",
-    "downloadUrl": "https://images.pexels.com/photos/14540964/pexels-photo-14540964.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85",
-    "license": "https://www.pexels.com/license/",
-    "licenseName": "Pexels License",
-    "checked": "2026-11-28",
-    "subject": "Woman with headphones and microphone recording a video podcast; phone and computer visible; portrait.",
-    "representation": "Illustrative stock photo, not a represented talent or agency client."
+    "representation": "Illustrative stock photo, not a represented talent or agency client.",
+    "file": "/assets/premium/creator-recording-1280.webp"
   },
   {
     "name": "boxing",
     "author": "Diego Corona",
     "url": "https://unsplash.com/photos/0jCAWsE_qfA",
-    "license": "https://unsplash.com/license"
-  },
-  {
-    "name": "football",
-    "author": "Manuel Navarro",
-    "url": "https://unsplash.com/photos/V4G9k-ev8q0",
-    "license": "https://unsplash.com/license"
-  },
-  {
-    "name": "athletics",
-    "author": "Jorge Alberto Vega Barrera",
-    "url": "https://unsplash.com/photos/1-nuy7fD3fw",
-    "license": "https://unsplash.com/license"
+    "license": "https://unsplash.com/license",
+    "file": "/assets/premium/boxing-1280.webp"
   },
   {
     "name": "architecture",
-    "file": "/assets/premium/architecture.jpg",
     "author": "Juan Pablo Daniel",
     "title": "Modern Geometric Black and White Building Facade",
     "url": "https://www.pexels.com/photo/modern-geometric-black-and-white-building-facade-36197789/",
@@ -80,29 +29,223 @@
     "licenseName": "Pexels License",
     "checked": "2026-12-03",
     "subject": "Monochrome geometric architectural facade, editorial illustration; not the agency offices.",
-    "representation": "Illustrative stock photo; no ownership or affiliation implied."
+    "representation": "Illustrative stock photo; no ownership or affiliation implied.",
+    "file": "/assets/premium/architecture-1280.webp"
+  },
+  {
+    "name": "hero-collage",
+    "author": "Gaby Lopez",
+    "title": "Athletes at a Starting Line",
+    "file": "/assets/premium/hero-collage-1280.webp",
+    "url": "https://www.pexels.com/photo/athletes-at-a-starting-line-13536517/",
+    "downloadUrl": "https://images.pexels.com/photos/13536517/pexels-photo-13536517.jpeg?auto=compress&cs=tinysrgb&w=2400&q=90",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-12-04",
+    "representation": "Illustrative stock photography; not represented talent or an agency campaign."
+  },
+  {
+    "name": "sports-montage",
+    "author": "Ansey Photography",
+    "title": "Athletes Competing in Outdoor Track Race",
+    "file": "/assets/premium/sports-montage-1280.webp",
+    "url": "https://www.pexels.com/photo/athletes-competing-in-outdoor-track-race-30144519/",
+    "downloadUrl": "https://images.pexels.com/photos/30144519/pexels-photo-30144519.jpeg?auto=compress&cs=tinysrgb&w=2400&q=90",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-12-04",
+    "representation": "Illustrative stock photography; not represented talent or an agency campaign."
+  },
+  {
+    "name": "creator-editorial",
+    "author": "Ron Lach",
+    "title": "A Tattooed Woman Vlogging on Her Phone while Putting a Clip on Her Hair",
+    "file": "/assets/premium/creator-editorial-1280.webp",
+    "url": "https://www.pexels.com/photo/a-tattooed-woman-vlogging-on-her-phone-while-putting-a-clip-on-her-hair-8371120/",
+    "downloadUrl": "https://images.pexels.com/photos/8371120/pexels-photo-8371120.jpeg?auto=compress&cs=tinysrgb&w=2400&q=90",
+    "license": "https://www.pexels.com/license/",
+    "licenseName": "Pexels License",
+    "checked": "2026-12-04",
+    "representation": "Illustrative stock photography; not represented talent or an agency campaign."
   },
   {
     "name": "campaign-studio",
-    "file": "/assets/premium/campaign-studio.jpg",
-    "author": "Cemrecan Yurtman",
-    "title": "Professional Film Crew Behind the Scenes in Studio",
-    "url": "https://www.pexels.com/photo/professional-film-crew-behind-the-scenes-in-studio-38058993/",
-    "downloadUrl": "https://images.pexels.com/photos/38058993/pexels-photo-38058993.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85",
+    "author": "cottonbro studio",
+    "title": "A Low Angle Shot of Bearded Men Shooting a Film while Wearing Bucket Hats",
+    "file": "/assets/premium/campaign-studio-1280.webp",
+    "url": "https://www.pexels.com/photo/a-low-angle-shot-of-bearded-men-shooting-a-film-while-wearing-bucket-hats-9834135/",
+    "downloadUrl": "https://images.pexels.com/photos/9834135/pexels-photo-9834135.jpeg?auto=compress&cs=tinysrgb&w=2400&q=90",
     "license": "https://www.pexels.com/license/",
     "licenseName": "Pexels License",
-    "checked": "2026-12-03",
-    "subject": "Camera operator working with professional cinema camera in a studio, warm natural side lighting.",
-    "representation": "Illustrative stock photo, not an agency campaign or endorsement by a person or equipment brand."
+    "checked": "2026-12-04",
+    "representation": "Illustrative stock photography; not represented talent or an agency campaign."
   },
   {
-    "name": "sponsorship",
-    "file": "/assets/premium/sponsorship.jpg",
-    "author": "Manuel Navarro",
-    "title": "Football team — sponsorship illustration",
-    "url": "https://unsplash.com/photos/V4G9k-ev8q0",
-    "license": "https://unsplash.com/license",
-    "subject": "Existing licensed football-team photograph reused as the sponsorship illustration.",
-    "representation": "Illustrative stock photo, not represented talents or a confirmed sponsorship."
+    "name": "race",
+    "author": "RUN 4 FFWPU",
+    "file": "/assets/premium/race-1280.webp",
+    "url": "https://www.pexels.com/photo/athletes-running-on-a-track-5961800/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or an agency campaign."
+  },
+  {
+    "name": "camera-detail",
+    "author": "cottonbro studio",
+    "file": "/assets/premium/camera-detail-1280.webp",
+    "url": "https://www.pexels.com/photo/close-up-of-a-camera-5274483/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or an agency campaign."
+  },
+  {
+    "name": "creative-work",
+    "author": "cottonbro studio",
+    "file": "/assets/premium/creative-work-1280.webp",
+    "url": "https://www.pexels.com/photo/person-holding-and-looking-photo-film-at-the-table-with-macbook-pro-3584999/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or an agency campaign."
+  },
+  {
+    "name": "film-camera",
+    "author": "cottonbro studio",
+    "file": "/assets/premium/film-camera-1280.webp",
+    "url": "https://www.pexels.com/photo/mechanical-device-2773496/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or an agency campaign."
+  },
+  {
+    "name": "cover-football",
+    "author": "Franco Monsalvo",
+    "file": "/assets/premium/cover-football-1280.webp",
+    "url": "https://www.pexels.com/photo/soccer-players-training-outdoors-on-green-field-37926440/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-basketball",
+    "author": "cottonbro studio",
+    "file": "/assets/premium/cover-basketball-1280.webp",
+    "url": "https://www.pexels.com/photo/person-holding-a-basketball-6777240/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-tennis",
+    "author": "Alejandra D",
+    "file": "/assets/premium/cover-tennis-1280.webp",
+    "url": "https://www.pexels.com/photo/man-swinging-his-tennis-racket-10470897/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-swimming",
+    "author": "david hou",
+    "file": "/assets/premium/cover-swimming-1280.webp",
+    "url": "https://www.pexels.com/photo/competitive-swimmers-racing-in-indoor-pool-35438623/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-cycling",
+    "author": "Guillaume Boulanger",
+    "file": "/assets/premium/cover-cycling-1280.webp",
+    "url": "https://www.pexels.com/photo/cyclist-racing-on-open-road-in-urban-marathon-37553949/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-podcast",
+    "author": "dlxmedia.hu",
+    "file": "/assets/premium/cover-podcast-1280.webp",
+    "url": "https://www.pexels.com/photo/studio-set-for-the-recording-of-a-podcast-11901222/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-fashion",
+    "author": "Ron Lach",
+    "file": "/assets/premium/cover-fashion-1280.webp",
+    "url": "https://www.pexels.com/photo/women-inside-a-studio-photo-shooting-7779214/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-team",
+    "author": "cottonbro studio",
+    "file": "/assets/premium/cover-team-1280.webp",
+    "url": "https://www.pexels.com/photo/basketball-player-talking-to-teammates-6764619/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-portrait",
+    "author": "Bastian Riccardi",
+    "file": "/assets/premium/cover-portrait-1280.webp",
+    "url": "https://www.pexels.com/photo/focused-female-tennis-player-with-racket-32542441/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-location",
+    "author": "Matheus Bertelli",
+    "file": "/assets/premium/cover-location-1280.webp",
+    "url": "https://www.pexels.com/photo/fashion-photo-shoot-16029799/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-styling",
+    "author": "Luisa Ganatios",
+    "file": "/assets/premium/cover-styling-1280.webp",
+    "url": "https://www.pexels.com/photo/fashion-shoot-with-model-and-stylists-37130823/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "cover-training",
+    "author": "Franco Monsalvo",
+    "file": "/assets/premium/cover-training-1280.webp",
+    "url": "https://www.pexels.com/photo/two-soccer-players-training-on-sunny-field-35779796/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "service-creator",
+    "author": "Reza Tavakoli",
+    "file": "/assets/premium/service-creator-1280.webp",
+    "url": "https://www.pexels.com/photo/man-listening-to-an-answer-on-a-podcast-23220998/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "service-partnership",
+    "author": "cottonbro studio",
+    "file": "/assets/premium/service-partnership-1280.webp",
+    "url": "https://www.pexels.com/photo/basketball-players-huddling-in-the-room-6764781/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "service-production",
+    "author": "Matheus Bertelli",
+    "file": "/assets/premium/service-production-1280.webp",
+    "url": "https://www.pexels.com/photo/photographer-working-in-model-agency-15380336/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "creator-detail",
+    "author": "Gül Işık",
+    "file": "/assets/premium/creator-detail-1280.webp",
+    "url": "https://www.pexels.com/photo/model-during-fashion-shoot-18338533/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
+  },
+  {
+    "name": "brand-campaign",
+    "author": "Rimiscky Tayuna",
+    "file": "/assets/premium/brand-campaign-1280.webp",
+    "url": "https://www.pexels.com/photo/fashion-photoshoot-in-modern-studio-setting-36027315/",
+    "license": "https://www.pexels.com/license/",
+    "representation": "Illustrative stock photograph; not represented talent or a commissioned agency campaign."
   }
 ]

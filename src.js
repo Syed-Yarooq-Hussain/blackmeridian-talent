@@ -1,3 +1,4 @@
+import {setupHeroSlider} from './ui/hero-slider.js';
 import '@fontsource/manrope/400.css';
 import '@fontsource/manrope/500.css';
 import '@fontsource/manrope/600.css';
@@ -6,6 +7,7 @@ import '@fontsource/cormorant-garamond/400-italic.css';
 import './premium.css';
 import './homepage.css';
 import './ui/team-editorial.css';
+import './ui/visual-refinement.css';
 import {pageComponents} from './ui/components.js';
 import {teamSection} from './ui/team.js';
 import {premiumCopy} from './ui/copy.js';
@@ -32,7 +34,7 @@ async function render(){
  document.querySelector('meta[name=description]').content=t.heroIntro;
  const c=pageComponents(t,langs,lang);
  document.querySelector('#app').innerHTML=c.header()+'<main id="main">'+c.hero()+c.about()+c.services()+c.creators()+c.sport()+c.brands()+teamSection()+c.roster()+c.contact()+'</main>'+c.footer();
- renderRoster();renderForm();bind();disposeMotion=setupMotion();
+ renderRoster();renderForm();bind();const stopMotion=setupMotion(),stopSlider=setupHeroSlider();disposeMotion=()=>{stopMotion();stopSlider();};
  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===formType));
 }
 function renderRoster(){const list=roster.talents.filter(p=>p.published&&(category==='all'||p.category===category));document.querySelector('#roster').innerHTML=list.length?`<div class="profile-grid">${list.map(p=>`<button class="profile" data-profile="${esc(p.id)}">${p.photo?`<img loading="lazy" src="${esc(p.photo)}" alt="${esc(p.name)}">`:''}<h3>${esc(p.name)}</h3><p>${esc(p.discipline)}</p><span>${txt('profile')}</span></button>`).join('')}</div>`:`<div class="empty"><span class="original-monogram empty-symbol" aria-hidden="true"><img src="/assets/black-meridian-original.png" width="1200" height="1200" alt=""></span><h3>${txt('emptyTitle')}</h3><p>${txt('emptyText')}</p>${button('apply','talent','outline')}</div>`;}

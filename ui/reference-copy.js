@@ -5,7 +5,7 @@ export const referenceCopy = {
     "learnMore": "Mehr erfahren",
     "architectureAlt": "Klare Linien einer modernen Architekturfassade",
     "studioAlt": "Professionelle Kamera- und Lichttechnik bei einer Produktion",
-    "sportsMontageAlt": "Illustrative Sportmontage: Tennis, Fußball, Leichtathletik, Basketball und Schwimmen."
+    "sportsMontageAlt": "Runners competing on a red athletics track."
   },
   "en": {
     "contactHeading": "Let’s",
@@ -13,7 +13,7 @@ export const referenceCopy = {
     "learnMore": "Learn more",
     "architectureAlt": "Clean lines of a contemporary architectural facade",
     "studioAlt": "Professional camera and lighting equipment during a production",
-    "sportsMontageAlt": "Illustrative sports montage: tennis, football, athletics, basketball and swimming."
+    "sportsMontageAlt": "Runners competing on a red athletics track."
   },
   "tr": {
     "learnMore": "Daha fazla bilgi"

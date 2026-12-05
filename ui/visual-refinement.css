@@ -1,0 +1,30 @@
+/* Restrained brand distribution, brighter photography; approved hero untouched. */
+#services:before,#services:after{display:none}
+.services-editorial{padding-top:70px;padding-bottom:70px}
+.service-portrait{display:flex;flex-direction:column;align-items:stretch;padding:0;min-height:0;border:0;border-radius:0;background:var(--black);overflow:visible}
+.service-portrait>picture{position:relative;inset:auto;z-index:auto;width:100%;height:280px;overflow:hidden}
+.service-portrait:after{display:none}
+.service-portrait img,.service-portrait:nth-child(3) img{filter:none;transform:none;object-position:center 35%}
+.service-portrait:hover img,.service-portrait:nth-child(3):hover img{transform:scale(1.025)}
+.service-portrait-copy{padding:24px 0 0;display:flex;flex-direction:column;flex:1;border-top:2px solid var(--brand-accent)}
+.service-portrait h3{font-size:clamp(23px,1.9vw,29px);line-height:1.15;min-height:2.3em}
+.service-portrait-copy>p{min-height:0;flex:1;margin-bottom:18px}
+.service-portrait-number{margin-bottom:16px;justify-content:space-between}
+.service-portrait-number>span{font:500 12px/1 'Manrope',sans-serif;letter-spacing:1px}
+.service-portrait-number svg{width:20px;height:20px}
+.service-portrait-link{margin-top:auto;border-top:1px solid color-mix(in srgb,var(--paper) 22%,transparent);padding-top:16px}
+.service-circle{background:transparent;border:1px solid color-mix(in srgb,var(--paper) 40%,transparent);width:32px;height:32px;font-size:17px}
+.service-portrait-link:hover .service-circle{background:var(--brand-accent);border-color:var(--brand-accent)}
+.reference-creators{padding-top:70px;padding-bottom:70px}
+.creator-story-main{clip-path:none}
+.creator-story-main img{object-position:55% center;filter:none}
+.creator-story-details figure:first-child img{object-position:center}
+.reference-about{padding-top:40px;padding-bottom:40px}
+.about-architecture img{object-position:65% center}
+.reference-section h2 em{font-size:.95em}
+.reference-label{letter-spacing:1.5px}
+.brand-studio:after{background:linear-gradient(90deg,transparent 80%,var(--black))}
+@media(max-width:1000px){.service-portrait>picture{height:310px}.service-portrait h3{font-size:29px}}
+@media(max-width:700px){.services-editorial,.reference-creators{padding-top:45px;padding-bottom:45px}.service-portrait>picture{height:320px}.service-portrait h3{min-height:0}.service-portrait-copy{padding-top:20px}.service-portrait-copy>p{max-width:none}.service-campaign{gap:38px}.reference-about{padding:0}.brand-studio:after{background:linear-gradient(0deg,var(--black),transparent 25%)}}
+@media(prefers-reduced-motion:reduce){.service-portrait:hover img,.service-portrait:nth-child(3):hover img{transform:none}}
+.creator-story-main img{object-position:28% center}.service-portrait:nth-child(2) img{object-position:50% 70%}
