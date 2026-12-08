@@ -28,3 +28,47 @@
 @media(max-width:700px){.services-editorial,.reference-creators{padding-top:45px;padding-bottom:45px}.service-portrait>picture{height:320px}.service-portrait h3{min-height:0}.service-portrait-copy{padding-top:20px}.service-portrait-copy>p{max-width:none}.service-campaign{gap:38px}.reference-about{padding:0}.brand-studio:after{background:linear-gradient(0deg,var(--black),transparent 25%)}}
 @media(prefers-reduced-motion:reduce){.service-portrait:hover img,.service-portrait:nth-child(3):hover img{transform:none}}
 .creator-story-main img{object-position:28% center}.service-portrait:nth-child(2) img{object-position:50% 70%}
+/* Team expertise and a clear enquiry chapter. */
+#team{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:7%;padding:90px 7%;background:var(--paper)}
+#team .team-intro{display:block;position:sticky;top:110px;align-self:start;margin:0;max-width:430px}
+#team .team-intro h2{font-size:clamp(42px,4.2vw,66px);line-height:1.04;margin-top:24px}
+#team .team-intro h2 em{display:block;margin-top:8px}
+#team .team-company{font-size:16px;line-height:1.8;margin-top:26px;max-width:350px}
+.team-contact-link{display:inline-block;margin-top:28px;padding-bottom:8px;border-bottom:1px solid var(--brand-accent);color:var(--brand-accent);font-size:14px}
+#team .team-list{display:grid;grid-template-columns:1fr;gap:0}
+#team .team-member,#team .team-member:nth-child(n+4){display:grid;grid-template-columns:48px minmax(0,1fr);grid-column:auto;gap:10px 24px;padding:26px 0;border-top:1px solid #40142633}
+#team .team-identity{padding:0;min-height:0;display:block}
+#team .team-member h3{font-size:clamp(26px,2.4vw,36px);line-height:1.15}
+#team .team-description{grid-column:2;margin:0;font-size:15px;line-height:1.75;max-width:520px}
+.team-icon{grid-row:1/3;display:grid;place-items:center;align-self:start;width:48px;height:48px;border:1px solid #40142633;border-radius:50%;color:var(--brand-accent)}
+.team-icon svg{width:24px;height:24px}
+#contact{padding:90px 7%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8%;align-items:start}
+#contact .section-heading{display:block}
+#contact h2{font-size:clamp(54px,6vw,88px);line-height:1.02;max-width:500px}
+#contact h2 em{display:block;margin-top:4px}
+#contact .contact-heading>p{font-size:16px;line-height:1.8;max-width:430px;margin-top:24px}
+#contact .direct-contact{gap:0;margin-top:30px}
+#contact .direct-contact a{padding:18px 0;border-bottom:1px solid #ffffff30;min-width:0;width:100%;font-size:clamp(16px,1.5vw,22px)}
+#contact .contact-sign{font-size:26px;margin-top:32px;opacity:.7}
+#contact .contact-form{padding:30px;border:1px solid #ffffff30;background:#ffffff04;border-radius:4px;min-width:0}
+#contact .form-tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid #ffffff30;padding:5px;gap:5px;margin-bottom:28px}
+#contact .form-tabs button{font-size:14px;padding:14px 10px;border:0;min-height:48px}
+#contact .form-tabs button[aria-pressed=true]{background:var(--paper);color:var(--black)}
+#contact form label{font-size:14px;line-height:1.6}
+#contact input:not([type=checkbox]),#contact textarea,#contact select{border:1px solid #ffffff40;padding:12px;min-height:48px;border-radius:2px;margin-top:8px;width:100%}
+#contact .consent{font-size:12px;line-height:1.8;align-items:start;margin-top:22px}
+#contact .consent input{flex-shrink:0;margin-top:5px}
+#contact button[type=submit]{width:100%;justify-content:center;margin-top:24px;min-height:52px}
+@media(max-width:800px){#team,#contact{grid-template-columns:1fr;gap:36px;padding:55px 6%}#team .team-intro{position:static;max-width:560px}#team .team-intro h2{font-size:48px}#team .team-company{max-width:500px}#contact .contact-form{padding:24px}#contact h2{font-size:64px}}
+@media(max-width:440px){#team .team-member{grid-template-columns:36px minmax(0,1fr);gap:10px 16px}.team-icon{width:36px;height:36px}.team-icon svg{width:20px;height:20px}#team .team-description{font-size:14px}#team .team-intro h2{font-size:42px}#contact .contact-form{padding:18px}#contact .field-row{grid-template-columns:1fr;gap:18px}#contact h2{font-size:56px}}
+/* Mobile: preserve the complete landscape film instead of cropping its sides. */
+@media(max-width:800px){
+ .hero.hero-video{display:flex;flex-direction:column;height:auto;min-height:0;max-height:none;padding:0 6%;aspect-ratio:auto}
+ .hero-video .hero-visual{position:relative;inset:auto;z-index:0;width:113.636364%;height:auto;aspect-ratio:16/9;margin-left:-6.818182%;flex-shrink:0}
+ .hero-video .hero-scene video{object-fit:contain;object-position:center;background:var(--black)}
+ .hero-video .hero-scrim{display:none}
+ .hero-video .hero-topline{padding-top:22px}
+ .hero-video .hero-content{padding:18px 0 24px;text-shadow:none;margin:0}
+ .hero-video .hero-controls{width:100%;padding:12px 0 18px}
+ .hero-video .hero-bottom{margin-top:22px}
+}

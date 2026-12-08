@@ -1,21 +1,10 @@
-const members = [
-  ['Alex Weber', 'Beratung & Vertrieb', 'Ich bin dein erster Ansprechpartner. Gemeinsam besprechen wir, was du vorhast und wie wir dich dabei unterstützen können.'],
-  ['Lea Santos', 'Social Media & Kundenbetreuung', 'Ich plane mit dir die Inhalte für deine Kanäle, stimme Beiträge mit dir ab und bin im Alltag für dich erreichbar.'],
-  ['Milan Berger', 'Content & Design', 'Ich gestalte Posts, Stories und Grafiken, die zu deiner Marke passen.'],
-  ['Sofia Moretti', 'Fotografie', 'Ich fotografiere Menschen, Produkte und Live-Events für deinen Auftritt auf der Website und in den sozialen Medien.'],
-  ['Noah Fischer', 'Videografie & Videoschnitt', 'Ich begleite dich mit der Kamera und schneide aus den Aufnahmen Reels, Interviews und Eventclips.'],
-];
-
-export function teamSection() {
-  return `<section id="team" class="team-section section" lang="de" aria-labelledby="team-heading">
-    <div class="team-intro" data-reveal><span class="eyebrow">Das Team</span>
-      <h2 id="team-heading">Die Menschen <em>dahinter.</em></h2><p class="team-company">Black Meridian Consulting Sales</p>
-      <p class="team-draft-note">Die Namen sind Beispiele für den Entwurf.</p>
-    </div>
-    <div class="team-list">${members.map(([name, role, description], i) => `<article class="team-member" data-reveal>
-      <span class="team-number" aria-hidden="true">0${i + 1}</span>
-      <div class="team-identity"><h3>${name}</h3><p class="team-role">${role}</p></div>
-      <p class="team-description">${description}</p>
-    </article>`).join('')}</div>
-  </section>`;
+import {lineIcon} from './reference-home.js';
+const names=['Alex Weber','Lea Santos','Milan Berger','Sofia Moretti','Noah Fischer'];
+const copy={
+ de:{label:'Unser Team',title:'Expertise, die',emphasis:'dich weiterbringt.',intro:'Beratung, Content und Produktion – gemeinsam für deinen nächsten Schritt.',cta:'Lass uns ins Gespräch kommen',roles:[['Beratung & Vertrieb','person','Deine Ziele verstehen. Passende Möglichkeiten finden. Die nächsten Schritte gemeinsam planen.'],['Social Media & Betreuung','camera','Inhalte und Kooperationen abstimmen – mit einem klaren Ansprechpartner im Alltag.'],['Content & Design','spark','Posts, Stories und visuelle Inhalte, die deine Positionierung sichtbar machen.'],['Fotografie','camera','Menschen, Produkte und Events für einen stimmigen Auftritt in digitalen Kanälen.'],['Video & Schnitt','film','Aus Aufnahmen werden Reels, Interviews und Eventclips mit einer klaren Geschichte.']]},
+ en:{label:'Our team',title:'Expertise that',emphasis:'moves you forward.',intro:'Consulting, content and production – working together on your next step.',cta:'Start a conversation',roles:[['Consulting & sales','person','Understand your goals, identify relevant opportunities and plan your next steps together.'],['Social media & support','camera','Coordinate content and collaborations with a clear point of contact day to day.'],['Content & design','spark','Posts, stories and visual content that communicate your positioning.'],['Photography','camera','People, products and events for a consistent presence across digital channels.'],['Video & editing','film','Turn footage into reels, interviews and event clips with a clear story.']]}
+};
+export function teamSection(lang='de'){
+ const t=copy[lang]||copy.en;
+ return `<section id="team" class="team-section section" lang="${lang==='de'?'de':'en'}" aria-labelledby="team-heading"><div class="team-intro" data-reveal><span class="eyebrow">${t.label}</span><h2 id="team-heading">${t.title}<em>${t.emphasis}</em></h2><p class="team-company">${t.intro}</p><a class="team-contact-link" href="#contact">${t.cta}</a></div><div class="team-list">${t.roles.map(([role,icon,description],i)=>`<article class="team-member" data-reveal><span class="team-icon" aria-hidden="true">${lineIcon(icon)}</span><div class="team-identity"><h3>${names[i]}</h3><p class="team-role">${role}</p></div><p class="team-description">${description}</p></article>`).join('')}</div></section>`;
 }
