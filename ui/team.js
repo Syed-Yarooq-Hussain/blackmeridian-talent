@@ -1,4 +1,4 @@
-import {lineIcon} from './reference-home.js';
+
 const names=['Alex Weber','Lea Santos','Milan Berger','Sofia Moretti','Noah Fischer'];
 const copy={
  de:{label:'Unser Team',title:'Expertise, die',emphasis:'dich weiterbringt.',intro:'Beratung, Content und Produktion – gemeinsam für deinen nächsten Schritt.',cta:'Lass uns ins Gespräch kommen',roles:[['Beratung & Vertrieb','person','Deine Ziele verstehen. Passende Möglichkeiten finden. Die nächsten Schritte gemeinsam planen.'],['Social Media & Betreuung','camera','Inhalte und Kooperationen abstimmen – mit einem klaren Ansprechpartner im Alltag.'],['Content & Design','spark','Posts, Stories und visuelle Inhalte, die deine Positionierung sichtbar machen.'],['Fotografie','camera','Menschen, Produkte und Events für einen stimmigen Auftritt in digitalen Kanälen.'],['Video & Schnitt','film','Aus Aufnahmen werden Reels, Interviews und Eventclips mit einer klaren Geschichte.']]},
@@ -6,5 +6,5 @@ const copy={
 };
 export function teamSection(lang='de'){
  const t=copy[lang]||copy.en;
- return `<section id="team" class="team-section section" lang="${lang==='de'?'de':'en'}" aria-labelledby="team-heading"><div class="team-intro" data-reveal><span class="eyebrow">${t.label}</span><h2 id="team-heading">${t.title}<em>${t.emphasis}</em></h2><p class="team-company">${t.intro}</p><a class="team-contact-link" href="#contact">${t.cta}</a></div><div class="team-list">${t.roles.map(([role,icon,description],i)=>`<article class="team-member" data-reveal><span class="team-icon" aria-hidden="true">${lineIcon(icon)}</span><div class="team-identity"><h3>${names[i]}</h3><p class="team-role">${role}</p></div><p class="team-description">${description}</p></article>`).join('')}</div></section>`;
+ return `<section id="team" class="team-section section" lang="${lang==='de'?'de':'en'}" aria-labelledby="team-heading"><div class="team-intro" data-reveal><span class="eyebrow">${t.label}</span><h2 id="team-heading">${t.title}<em>${t.emphasis}</em></h2><p class="team-company">${t.intro}</p><a class="team-contact-link" href="#contact">${t.cta}</a></div><div class="team-list">${t.roles.map(([role,icon,description],i)=>`<article class="team-member" data-reveal><div class="team-identity"><h3>${names[i]}</h3><p class="team-role">${role}</p></div><p class="team-description">${description}</p></article>`).join('')}</div></section>`;
 }

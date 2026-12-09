@@ -72,3 +72,21 @@
  .hero-video .hero-controls{width:100%;padding:12px 0 18px}
  .hero-video .hero-bottom{margin-top:22px}
 }
+/* Text-only about section. */
+#about.reference-about{display:block;padding:60px 7%}
+#about .about-editorial{padding:0;max-width:1280px;margin:0 auto}
+#about .about-editorial-intro{max-width:600px}
+@media(max-width:700px){#about.reference-about{padding:40px 6%}}
+/* Text-only controls and team entries: no decorative icons. */
+#team .team-member,#team .team-member:nth-child(n+4){grid-template-columns:1fr;gap:12px;padding:26px 0}
+#team .team-description{grid-column:1}
+.service-portrait-link{justify-content:flex-start}
+.partnership-formats summary{list-style:none}
+.partnership-formats summary::-webkit-details-marker{display:none}
+.partnership-formats summary{text-decoration:underline;text-underline-offset:5px}
+/* Hero actions: Bordeaux primary and solid white secondary. */
+.hero-video .actions .button{background:var(--brand-accent);border-color:var(--brand-accent);color:#fff;justify-content:center}
+.hero-video .actions .button.outline{background:#fff;border-color:#fff;color:var(--black)}
+.hero-video .actions .button:hover{background:#651d38;border-color:#651d38;color:#fff}
+.hero-video .actions .button.outline:hover{background:var(--paper);border-color:var(--paper);color:var(--black)}
+.hero-video .actions .button:focus-visible{outline:2px solid #fff;outline-offset:4px}

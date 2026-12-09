@@ -1,0 +1,4 @@
+import {chromium} from '@playwright/test';
+const b=await chromium.launch({channel:'chrome'});const p=await b.newPage();
+for(const route of ["/en/about/","/en/services/","/en/contact/","/en/how-we-work/"]){try{await p.goto('http://localhost:3000'+route,{timeout:10000});const issues=await p.locator('h1,h2,h3,h4,p,a,span,button,label').evaluateAll(es=>es.filter(e=>e.getBoundingClientRect().width&&e.textContent.trim()).map(e=>{let s=getComputedStyle(e),x=e,bg;while(x){bg=getComputedStyle(x).backgroundColor;if(bg!=='rgba(0, 0, 0, 0)')break;x=x.parentElement}return {text:e.textContent.trim().slice(0,65),class:e.className,color:s.color,bg}}).filter(x=>{const c=x.color.match(/\d+/g),b=x.bg?.match(/\d+/g);return c&&b&&c.slice(0,3).every(n=>+n<100)&&b.slice(0,3).every(n=>+n<100)}));console.log(route,JSON.stringify(issues));}catch(e){console.log(route,e.message.split('\n')[0]);}}
+await b.close();

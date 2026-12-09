@@ -1,0 +1,4 @@
+import {chromium,expect} from '@playwright/test';
+const b=await chromium.launch({channel:'chrome'});const p=await b.newPage();
+try{await p.goto('http://localhost:3000/en/careers/');await expect(p.locator('.careers')).toContainText('There are no open positions at the moment.',{timeout:35000});await expect(p.locator('.jobs-pagination')).toHaveCount(0);await expect(p.getByRole('button',{name:'Try again',exact:true})).toHaveCount(0);console.log('Live empty list: no error, retry or pagination.');
+await p.route('**/public/websites/**/jobs?**',r=>r.fulfill({status:503,contentType:'application/json',body:JSON.stringify({message:'Unavailable'})}));await p.reload();await expect(p.getByRole('button',{name:'Try again',exact:true})).toBeVisible();await expect(p.locator('.careers')).not.toContainText('There are no open positions at the moment.');console.log('Actual failure remains distinct from an empty list.');}finally{await b.close()}
